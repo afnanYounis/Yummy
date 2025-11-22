@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yummy</title>
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+     
+
+    <aside>
+      <div class="d-flex justify-content-between flex-column p-3">
+        <ul class="sidebar_list">
+          <li class="sidebar_list_item" data-page="search">
+            <a href="#" class="sidebar_list_item_link"> search </a>
+          </li>
+          <li class="sidebar_list_item" data-page="categories">
+            <a href="#" class="sidebar_list_item_link"> categories </a>
+          </li>
+          <li class="sidebar_list_item" data-page="area">
+            <a href="#" class="sidebar_list_item_link"> area </a>
+          </li>
+          <li class="sidebar_list_item" data-page="ingredients">
+            <a href="#" class="sidebar_list_item_link"> ingredients </a>
+          </li>
+          <li class="sidebar_list_item" data-page="contact-us">
+            <a href="#" class="sidebar_list_item_link"> contact us </a>
+          </li>
+        </ul>
+        <div>
+          <ul class="d-flex gap-2">
+            <li>
+              <a href="#">
+                <i class="fa-brands fa-facebook-f"></i>
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <i class="fa-brands fa-twitter"></i>
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <i class="fa-solid fa-globe"></i>
+              </a>
+            </li>
+          </ul>
+          <p class="text-white">Copyright &copy; 2024 All Rights Reserved</p>
+        </div>
+      </div>
+      <div class="sidebar_toggle_menu">
+        <div class="sidebar__logo">
+          <img src="imgs/logo.png" alt="logo" />
+        </div>
+        <button class="sidebar_btn" aria-label="toggle-sidebar">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="sidebar_links">
+          <li>
+            <a href="#">
+              <i class="fa-solid fa-share-nodes"></i>
+            </a>
+          </li>
+          <li>
+            <a href="#">
+              <i class="fa-solid fa-globe"></i>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </aside>
+    <section>
+      <div class="container py-3" id="pages"></div>
+      <div class="meal_details text-light">
+        <button
+          class="text-white meal_details_close"
+          aria-label="close-sidebar"
+        >
+          <i class="fa-solid fa-xmark fa-2x"></i>
+        </button>
+        <div class="container">
+          <div class="row gap-3">
+            <div class="d-flex gap-3 flex-column col-lg-4">
+              <img
+                src=""
+                alt=""
+                class="meal_details_image rounded"
+                loading="lazy"
+              />
+              <h3 class="meal_details_title"></h3>
+            </div>
+            <div class="col-lg-7 gap-2 d-flex flex-column">
+              <h3>Instructions</h3>
+              <p class="meal_details_instructions"></p>
+              <h3>
+                Area:
+                <span class="meal_details_area fw-normal"></span>
+              </h3>
+              <h3>
+                Category:
+                <span class="meal_details_category fw-normal"></span>
+              </h3>
+              <div class="d-flex flex-wrap">
+                <h3>Recipes:</h3>
+                <ol class="meal_details_ingredients"></ol>
+              </div>
+              <div class="d-flex gap-3 align-items-center">
+                <h3>Tags:</h3>
+                <ul
+                  class="meal_details_tags fw-bold d-flex flex-wrap align-items-center gap-3 p-0 m-0"
+                ></ul>
+              </div>
+              <div class="d-flex align-items-center gap-2 flex-wrap">
+                <a
+                  href=""
+                  class="meal_details_source btn btn-outline-light"
+                  target="_blank"
+                >
+                  Source
+                  <i class="fa-solid fa-link"></i>
+                </a>
+                <a
+                  href=""
+                  class="meal_details_youtube btn btn-outline-danger"
+                  target="_blank"
+                >
+                  Youtube
+                  <i class="fa-brands fa-youtube"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+   
+   
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/index.js"></script>
+</body>
+</html>
